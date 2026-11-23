@@ -1,0 +1,61 @@
+{
+  "model": "swin_tiny",
+  "seed": 123,
+  "test_images": 1600,
+  "checkpoint": "publication_outputs_modern/benchmark_swin_tiny/seed_123/final_model.pth",
+  "reference_predictions": "publication_outputs_modern/benchmark_swin_tiny/seed_123/test_predictions.csv",
+  "prediction_agreement": 1.0,
+  "max_probability_difference": 5.574173202516075e-06,
+  "feature_dimension": 768,
+  "pca_components": 50,
+  "selected_cases": [
+    {
+      "model": "swin_tiny",
+      "file": "Te-gl_124.jpg",
+      "row": 0,
+      "kind": "Correct",
+      "true_class": "glioma",
+      "predicted_class": "glioma",
+      "confidence": 0.9996531009674072
+    },
+    {
+      "model": "swin_tiny",
+      "file": "Te-me_294.jpg",
+      "row": 1,
+      "kind": "Correct",
+      "true_class": "meningioma",
+      "predicted_class": "meningioma",
+      "confidence": 0.987103283405304
+    },
+    {
+      "model": "swin_tiny",
+      "file": "Te-no_109.jpg",
+      "row": 2,
+      "kind": "Correct",
+      "true_class": "notumor",
+      "predicted_class": "notumor",
+      "confidence": 0.9999277591705322
+    },
+    {
+      "model": "swin_tiny",
+      "file": "Te-pi_334.jpg",
+      "row": 3,
+      "kind": "Correct",
+      "true_class": "pituitary",
+      "predicted_class": "pituitary",
+      "confidence": 0.9998351335525513
+    },
+    {
+      "model": "swin_tiny",
+      "file": "Te-gl_349.jpg",
+      "row": 4,
+      "kind": "Error",
+      "true_class": "glioma",
+      "predicted_class": "pituitary",
+      "confidence": 0.7788483500480652
+    }
+  ],
+  "status": "PROVISIONAL_ORIGINAL_SPLIT",
+  "warning": "ORIGINAL-SPLIT RESULTS \u2014 PROVISIONAL; NOT LEAKAGE-CORRECTED",
+  "copy_note": "Original generation report. The two input paths are repository-relative in this copy."
+}

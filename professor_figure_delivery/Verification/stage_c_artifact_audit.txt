@@ -1,0 +1,11 @@
+All 1600 image paths and bytes match HEAD. Ordered SHA-256: d6f444f2662b35efd2d73afe027f7055550fec7f5a5ec613d1b45e7cd42ffa3b
+convnext_tiny: strict load and runtime gates completed, checkpoint dec0653b498d38cef693e3224b7417ccfe74b3ee96ca01bcf01e13e20d4955d0
+convnext_tiny: 100% top-1 agreement, max abs Δp 5.40801582338e-06, mean abs Δp 7.91503103005e-08
+convnext_tiny: 1600 matched finite coordinate rows, 6 nondegenerate Grad-CAM maps, warnings []
+fig4_gradcam_convnext_tiny.png: (2658, 4572), SHA-256 36e97c4737b2203b218910f6fd03d5b6ae40c0d4fe4def4e2b57fc03e7948c87
+fig5_tsne_convnext_tiny.png: (2127, 1830), SHA-256 c83a6a7c9524234127c3df989cd7e5f3f8387b649e7aafde6fc7fb26d72ed0b2
+swin_tiny: strict load and runtime gates completed, checkpoint 9270b44920d75f7053594f38cc127e60ce3c0dbe03e246bafe79c357eaf7711b
+swin_tiny: 100% top-1 agreement, max abs Δp 5.57417320252e-06, mean abs Δp 1.08449166121e-07
+swin_tiny: 1600 matched finite coordinate rows, 6 nondegenerate Grad-CAM maps, warnings []
+fig4_gradcam_swin_tiny.png: (2658, 4572), SHA-256 50df7ddab16b531b111f469ca87632dc9042c4d616d210e8cc7e57ee4cfc3d0a
+fig5_tsne_swin_tiny.png: (2128, 1830), SHA-256 ba7cc298db2d546421ed80853f6232a6906e831df4a8c2bd5721a95684b75663

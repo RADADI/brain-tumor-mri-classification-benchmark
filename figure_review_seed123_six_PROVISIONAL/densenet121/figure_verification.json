@@ -1,0 +1,292 @@
+{
+  "model": "densenet121",
+  "seed": 123,
+  "test_images": 1600,
+  "class_order": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "input_size": 224,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "inception_transform_input": false,
+  "device": "cpu",
+  "command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 generate_fig4_fig5_all_models.py --model densenet121 --seed 123 --output figure_review_seed123_six_PROVISIONAL",
+  "python_version": "3.14.0",
+  "library_versions": {
+    "torch": "2.13.0",
+    "torchvision": "0.28.0",
+    "numpy": "2.5.2",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.1",
+    "scikit-learn": "1.9.0"
+  },
+  "test_dataset_ordered_sha256": "d6f444f2662b35efd2d73afe027f7055550fec7f5a5ec613d1b45e7cd42ffa3b",
+  "artifacts": {
+    "configuration": {
+      "path": "/Users/hemishradadiya/Downloads/brain-tumor-mri-classification-benchmark/publication_outputs/benchmark_densenet121/seed_123/config.json",
+      "sha256": "e3ee0fd6f099cdb9ff9286f50217cdc4bec640ecb9012fa2b049d7c8dab76856"
+    },
+    "checkpoint": {
+      "path": "/Users/hemishradadiya/Downloads/brain-tumor-mri-classification-benchmark/publication_outputs/benchmark_densenet121/seed_123/final_model.pth",
+      "sha256": "6f4ba7827ce398b9c52d7e81eb159cfd1732855febc4ff9631d9511aec339151"
+    },
+    "reference_predictions": {
+      "path": "/Users/hemishradadiya/Downloads/brain-tumor-mri-classification-benchmark/publication_outputs/benchmark_densenet121/seed_123/test_predictions.csv",
+      "sha256": "f61dce357df524568afef0de00492dd38192998c3edfaaf093b136e6718269e8"
+    },
+    "split_manifest": {
+      "path": "/Users/hemishradadiya/Downloads/brain-tumor-mri-classification-benchmark/publication_outputs/benchmark_densenet121/seed_123/split_manifest.csv",
+      "sha256": "3dcf6e804967cded65fbdabe8f60ba4f1d46567a4f88d2da82178e1ddc2d7da7"
+    }
+  },
+  "generator_sha256": "dc3244f5ad3410e12f19ab4bc3c4e04254efe731af8c6ca4665eb85a794b3d12",
+  "prediction_agreement": 1.0,
+  "max_probability_difference": 2.2066287918093286e-05,
+  "mean_probability_difference": 7.892478322169994e-07,
+  "probability_tolerance": 0.001,
+  "feature_dimension": 512,
+  "feature_extraction": "input to classifier.4",
+  "gradcam_target_layer": "features.norm5",
+  "status": "PROVISIONAL_ORIGINAL_SPLIT",
+  "selected_cases": [
+    {
+      "row": 0,
+      "file": "Te-gl_352.jpg",
+      "relative_path": "glioma/Te-gl_352.jpg",
+      "selection": "model-specific",
+      "kind": "correct",
+      "true_class": "glioma",
+      "predicted_class": "glioma",
+      "confidence": 0.9943877,
+      "target_layer": "features.norm5",
+      "predicted_class_cam": {
+        "target_class": "glioma",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.0,
+          0.3743573725223541
+        ],
+        "status": "rendered"
+      },
+      "true_class_cam": {
+        "target_class": "glioma",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.0,
+          0.3743573725223541
+        ],
+        "status": "rendered"
+      }
+    },
+    {
+      "row": 1,
+      "file": "Te-me_231.jpg",
+      "relative_path": "meningioma/Te-me_231.jpg",
+      "selection": "model-specific",
+      "kind": "correct",
+      "true_class": "meningioma",
+      "predicted_class": "meningioma",
+      "confidence": 0.9017096,
+      "target_layer": "features.norm5",
+      "predicted_class_cam": {
+        "target_class": "meningioma",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.0,
+          0.16889457404613495
+        ],
+        "status": "rendered"
+      },
+      "true_class_cam": {
+        "target_class": "meningioma",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.0,
+          0.16889457404613495
+        ],
+        "status": "rendered"
+      }
+    },
+    {
+      "row": 2,
+      "file": "Te-no_230.jpg",
+      "relative_path": "notumor/Te-no_230.jpg",
+      "selection": "model-specific",
+      "kind": "correct",
+      "true_class": "notumor",
+      "predicted_class": "notumor",
+      "confidence": 0.9998642,
+      "target_layer": "features.norm5",
+      "predicted_class_cam": {
+        "target_class": "notumor",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.021198736503720284,
+          0.3696669638156891
+        ],
+        "status": "rendered"
+      },
+      "true_class_cam": {
+        "target_class": "notumor",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.021198736503720284,
+          0.3696669638156891
+        ],
+        "status": "rendered"
+      }
+    },
+    {
+      "row": 3,
+      "file": "Te-pi_231.jpg",
+      "relative_path": "pituitary/Te-pi_231.jpg",
+      "selection": "model-specific",
+      "kind": "correct",
+      "true_class": "pituitary",
+      "predicted_class": "pituitary",
+      "confidence": 0.9834382,
+      "target_layer": "features.norm5",
+      "predicted_class_cam": {
+        "target_class": "pituitary",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.0,
+          0.3386920392513275
+        ],
+        "status": "rendered"
+      },
+      "true_class_cam": {
+        "target_class": "pituitary",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          0.0,
+          0.3386920392513275
+        ],
+        "status": "rendered"
+      }
+    },
+    {
+      "row": 4,
+      "file": "Te-gl_337.jpg",
+      "relative_path": "glioma/Te-gl_337.jpg",
+      "selection": "model-specific",
+      "kind": "error",
+      "true_class": "glioma",
+      "predicted_class": "meningioma",
+      "confidence": 0.7352033,
+      "target_layer": "features.norm5",
+      "predicted_class_cam": {
+        "target_class": "meningioma",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          9.185748058371246e-05,
+          0.10461612790822983
+        ],
+        "status": "rendered"
+      },
+      "true_class_cam": {
+        "target_class": "glioma",
+        "activation_shape_nchw": [
+          1,
+          1024,
+          7,
+          7
+        ],
+        "heatmap_range_before_normalization": [
+          5.350432184059173e-05,
+          0.09217920899391174
+        ],
+        "status": "rendered"
+      }
+    }
+  ],
+  "embedding": {
+    "pca": {
+      "copy": true,
+      "iterated_power": "auto",
+      "n_components": 50,
+      "n_oversamples": 10,
+      "power_iteration_normalizer": "auto",
+      "random_state": 123,
+      "svd_solver": "auto",
+      "tol": 0.0,
+      "whiten": false
+    },
+    "tsne": {
+      "angle": 0.5,
+      "early_exaggeration": 12.0,
+      "init": "pca",
+      "learning_rate": "auto",
+      "max_iter": 1500,
+      "method": "barnes_hut",
+      "metric": "euclidean",
+      "metric_params": null,
+      "min_grad_norm": 1e-07,
+      "n_components": 2,
+      "n_iter_without_progress": 300,
+      "n_jobs": null,
+      "perplexity": 30,
+      "random_state": 123,
+      "verbose": 0
+    }
+  },
+  "warnings": []
+}
