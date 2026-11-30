@@ -1,0 +1,1 @@
+Predicted-class Grad-CAM for eight models on the original seed-123 test split. Each pair shows the MRI as resized for inference and its saved attribution overlay. The class labels are the reference labels and match the predictions for these cases. Warmer colors indicate stronger attribution to the predicted class within each map. The original-split results are provisional.

@@ -1,0 +1,1 @@
+Two-dimensional t-SNE of penultimate features from eight models on the same 1,600 original seed-123 test MRIs. For each model, 50 principal components were retained before fitting t-SNE separately. Color and shape indicate the reference class. Open black rings mark misclassified cases. These exploratory results use the provisional original split.

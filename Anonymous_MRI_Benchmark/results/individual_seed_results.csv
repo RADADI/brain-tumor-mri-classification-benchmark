@@ -1,0 +1,25 @@
+architecture,seed,test_images,accuracy,precision_macro,recall_macro,f1_macro,auc_macro_ovr,available_evidence
+ResNet50,42,,,,,,,Unavailable in accessible records
+ResNet50,123,1600,0.893125,0.9028809789410677,0.893125,0.8898619557798857,0.979503125,From saved predictions
+ResNet50,2026,,,,,,,Unavailable in accessible records
+InceptionV3,42,,,,,,,Unavailable in accessible records
+InceptionV3,123,1600,0.881875,0.8966989122431832,0.881875,0.8791003808209662,0.9793690104166666,From saved predictions
+InceptionV3,2026,,,,,,,Unavailable in accessible records
+EfficientNetB0,42,,,,,,,Unavailable in accessible records
+EfficientNetB0,123,1600,0.878125,0.8916468936755435,0.878125,0.8742528744028326,0.9705036458333334,From saved predictions
+EfficientNetB0,2026,,,,,,,Unavailable in accessible records
+DenseNet121,42,,,,,,,Unavailable in accessible records
+DenseNet121,123,1600,0.85125,0.8667463675765771,0.8512500000000001,0.8450807056863074,0.9711385416666667,From saved predictions
+DenseNet121,2026,,,,,,,Unavailable in accessible records
+VGG16,42,,,,,,,Unavailable in accessible records
+VGG16,123,1600,0.92,0.9278160133786949,0.9199999999999999,0.9177037689548087,0.9865950520833333,From saved predictions
+VGG16,2026,,,,,,,Unavailable in accessible records
+VGG19,42,,,,,,,Unavailable in accessible records
+VGG19,123,1600,0.90125,0.905319680788378,0.9012500000000001,0.8991993890816903,0.9824036458333334,From saved predictions
+VGG19,2026,,,,,,,Unavailable in accessible records
+ConvNeXt-Tiny,42,1600,0.91875,0.9261572455527128,0.9187500000000001,0.9157466240869798,0.9847083333333333,"Saved evaluation, checked against predictions"
+ConvNeXt-Tiny,123,1600,0.924375,0.9302977936345076,0.924375,0.9221420533832725,0.9843088541666667,"Saved evaluation, checked against predictions"
+ConvNeXt-Tiny,2026,1600,0.928125,0.9355998323670737,0.9281250000000001,0.9253979969281647,0.9839848958333333,"Saved evaluation, checked against predictions"
+Swin-Tiny,42,1600,0.919375,0.9257514396762945,0.9193749999999999,0.9173850837949069,0.9813807291666667,"Saved evaluation, checked against predictions"
+Swin-Tiny,123,1600,0.915,0.920702320103727,0.915,0.9127690680810424,0.9834255208333332,"Saved evaluation, checked against predictions"
+Swin-Tiny,2026,1600,0.9175,0.9278452708511816,0.9175,0.9158556528775145,0.9821088541666667,"Saved evaluation, checked against predictions"
